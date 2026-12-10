@@ -1,6 +1,6 @@
 # Fabrício Candido
 
-Tenho 25 anos, moro em Gravataí (RS) e divido o dia entre planilha de gestão e código.
+Tenho 25 anos, moro em Gravataí (RS), programo desde 2020 e divido o dia entre planilha de gestão e código.
 
 Estudo Administração na UNIASSELVI e estagio no ADM da Artuga Terraplenagem, onde também desenvolvo o ERP da empresa. Quem usa o sistema trabalha a poucos metros de mim e avisa na hora quando algo não funciona. Por isso eu começo sempre perguntando como o processo é hoje, onde ele trava e quem vai usar a tela. O que aprendo na faculdade sobre processo, custo e controle vira regra de negócio no código.
 
