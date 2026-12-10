@@ -16,6 +16,7 @@ Estudo Administração na UNIASSELVI e estagio no ADM da Artuga Terraplenagem, o
 - Prefiro uma tela simples que o pessoal use a uma bonita que ninguém abre.
 - Leio documentação em inglês sem tradutor.
 - Estudo inteligência artificial e programação fora do horário.
+- Faço um curso de AWS e me preparo para a certificação AWS Certified Cloud Practitioner (CLF-C02).
 
 ## Ferramentas
 
