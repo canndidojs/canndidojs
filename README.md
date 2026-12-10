@@ -20,7 +20,7 @@ Estudo Administração na UNIASSELVI e estagio no ADM da Artuga Terraplenagem, o
 
 ## Ferramentas
 
-JavaScript, React, HTML, CSS, Bootstrap, Node.js, AWS, Git, GitHub e VS Code.
+JavaScript, React, HTML, CSS, Bootstrap, Node.js, SQL, AWS, Git, GitHub e VS Code.
 
 ## Contato
 
