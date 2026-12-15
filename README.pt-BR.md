@@ -59,6 +59,10 @@ Gosto de software que o pessoal realmente usa. Quem usa o ERP em que trabalho se
 
 <br>
 
+<sub>Cursos: <b>CodeBoost</b> (<a href="https://github.com/canndidojs/codeboost-curso">exercícios</a>) · AWS Cloud Practitioner (estudando)</sub>
+
+<br>
+
 ### Como eu trabalho
 
 - Entendo o problema do usuário antes de escolher a tecnologia.

@@ -59,6 +59,10 @@ I like software that people actually use. The people who use the ERP I work on s
 
 <br>
 
+<sub>Courses: <b>CodeBoost</b> (<a href="https://github.com/canndidojs/codeboost-curso">exercises</a>) · AWS Cloud Practitioner (studying)</sub>
+
+<br>
+
 ### How I work
 
 - I understand the user's problem before choosing the technology.
