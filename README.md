@@ -30,28 +30,28 @@ I like software that people actually use. The people who use the ERP I work on s
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <b>Artuga ERP</b><br>
-      <sub>Management system used daily at the company. I did the analysis and development of 2 modules and keep maintaining and evolving it. Private code.</sub><br><br>
-      <code>React</code> <code>Node.js</code> <code>SQL</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/canndidojs/emberbar"><b>Emberbar</b></a><br>
-      <sub>Shows your Claude usage limits right in the Windows taskbar.</sub><br><br>
-      <code>Swift</code>
-    </td>
+    <td width="50%" valign="top"><b>Artuga ERP</b></td>
+    <td width="50%" valign="top"><a href="https://github.com/canndidojs/emberbar"><b>Emberbar</b></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/canndidojs/agenda-obsidian"><b>Agenda Obsidian</b></a><br>
-      <sub>Desktop agenda connected to Obsidian.</sub><br><br>
-      <code>HTML</code> <code>JavaScript</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/canndidojs/Cadastros"><b>Cadastros</b></a><br>
-      <sub>Registration screens built with React, TypeScript and Material UI.</sub><br><br>
-      <code>React</code> <code>TypeScript</code> <code>Material UI</code>
-    </td>
+    <td width="50%" valign="top"><sub>Management system used daily at the company. I did the analysis and development of 2 modules and keep maintaining and evolving it. Private code.</sub></td>
+    <td width="50%" valign="top"><sub>Shows your Claude usage limits right in the Windows taskbar.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><code>React</code> <code>Node.js</code> <code>SQL</code></td>
+    <td width="50%" valign="top"><code>Swift</code></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/canndidojs/agenda-obsidian"><b>Agenda Obsidian</b></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/canndidojs/Cadastros"><b>Cadastros</b></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><sub>Desktop agenda connected to Obsidian.</sub></td>
+    <td width="50%" valign="top"><sub>Registration screens built with React, TypeScript and Material UI.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><code>HTML</code> <code>JavaScript</code></td>
+    <td width="50%" valign="top"><code>React</code> <code>TypeScript</code> <code>Material UI</code></td>
   </tr>
 </table>
 
