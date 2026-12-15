@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Fabrício Candido. Administration student and developer.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3f4f6"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#d97706" stop-opacity="0.18"/><stop offset="1" stop-color="#d97706" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <circle cx="1090" cy="160" r="260" fill="url(#glow)"/>
+  <g fill="none" stroke="#d97706" stroke-width="2" opacity="0.9">
+    <circle cx="1090" cy="160" r="110" opacity="0.35"/>
+    <circle cx="1090" cy="160" r="70" opacity="0.6"/>
+    <circle cx="1090" cy="160" r="6" fill="#d97706" stroke="none"/>
+  </g>
+  <rect x="80" y="86" width="56" height="6" rx="3" fill="#d97706"/>
+  <text x="80" y="170" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#111827">Fabrício Candido</text>
+  <text x="80" y="214" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#374151">Administration student &amp; developer. Software people actually use.</text>
+  <text x="80" y="262" font-family="Consolas, Menlo, monospace" font-size="20" fill="#6b7280">React  ·  Node.js  ·  SQL  ·  AWS</text>
+</svg>

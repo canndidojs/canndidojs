@@ -1,27 +1,73 @@
-# Fabrício Candido
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Fabrício Candido. Administration student and developer." src="assets/banner-dark.svg" width="100%">
+</picture>
 
-Tenho 25 anos, moro em Gravataí (RS), programo desde 2020 e divido o dia entre planilha de gestão e código.
+<p align="right"><sub><b>English</b> &nbsp;·&nbsp; <a href="https://github.com/canndidojs/canndidojs/blob/main/README.pt-BR.md">Português</a></sub></p>
 
-Estudo Administração na UNIASSELVI e estagio no ADM da Artuga Terraplenagem, onde também desenvolvo o ERP da empresa. Quem usa o sistema trabalha a poucos metros de mim e avisa na hora quando algo não funciona. Por isso eu começo sempre perguntando como o processo é hoje, onde ele trava e quem vai usar a tela. O que aprendo na faculdade sobre processo, custo e controle vira regra de negócio no código.
+Administration student at **UNIASSELVI** and developer, based in Gravataí, Brazil. I split my day between the management spreadsheet and the code.
 
-## O que eu faço
+I like software that people actually use. The people who use the ERP I work on sit a few meters from me and tell me right away when something breaks, so I always start by asking how the process works today, where it gets stuck and who will use the screen.
 
-- Mantenho e evoluo o ERP da Artuga, que a empresa usa todo dia.
-- Fiz a análise e o desenvolvimento de 2 módulos dele.
-- Aplicações web com React no front e Node.js no back.
+**Now:** evolving the ERP at **Artuga Terraplenagem**, which the company uses every day, and studying for the **AWS Certified Cloud Practitioner** (CLF-C02).
 
-## Como eu trabalho
+<br>
 
-- Entendo o problema do usuário antes de escolher a tecnologia.
-- Prefiro uma tela simples que o pessoal use a uma bonita que ninguém abre.
-- Leio documentação em inglês sem tradutor.
-- Estudo inteligência artificial e programação fora do horário.
-- Faço um curso de AWS e me preparo para a certificação AWS Certified Cloud Practitioner (CLF-C02).
+### Tools
 
-## Ferramentas
+<table>
+  <tr><td><b>Languages</b></td><td>JavaScript &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; SQL</td></tr>
+  <tr><td><b>Front-end</b></td><td>React &nbsp;/&nbsp; HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; Bootstrap &nbsp;/&nbsp; Material UI</td></tr>
+  <tr><td><b>Back-end</b></td><td>Node.js &nbsp;/&nbsp; REST APIs</td></tr>
+  <tr><td><b>Cloud</b></td><td>AWS (studying)</td></tr>
+  <tr><td><b>Tools</b></td><td>Git &nbsp;/&nbsp; GitHub &nbsp;/&nbsp; VS Code</td></tr>
+</table>
 
-JavaScript, React, HTML, CSS, Bootstrap, Node.js, SQL, AWS, Git, GitHub e VS Code.
+<br>
 
-## Contato
+### Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Artuga ERP</b><br>
+      <sub>Management system used daily at the company. I did the analysis and development of 2 modules and keep maintaining and evolving it. Private code.</sub><br><br>
+      <code>React</code> <code>Node.js</code> <code>SQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/canndidojs/emberbar"><b>Emberbar</b></a><br>
+      <sub>Shows your Claude usage limits right in the Windows taskbar.</sub><br><br>
+      <code>Swift</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/canndidojs/agenda-obsidian"><b>Agenda Obsidian</b></a><br>
+      <sub>Desktop agenda connected to Obsidian.</sub><br><br>
+      <code>HTML</code> <code>JavaScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/canndidojs/Cadastros"><b>Cadastros</b></a><br>
+      <sub>Registration screens built with React, TypeScript and Material UI.</sub><br><br>
+      <code>React</code> <code>TypeScript</code> <code>Material UI</code>
+    </td>
+  </tr>
+</table>
+
+<sub>Also: <a href="https://github.com/canndidojs/estudos-node">Node.js back-end studies</a> · <a href="https://github.com/canndidojs/lp-colina">Colina Tech landing page</a></sub>
+
+<br>
+
+### How I work
+
+- I understand the user's problem before choosing the technology.
+- I prefer a simple screen people use over a pretty one nobody opens.
+- What I learn in Administration about process, cost and control becomes business rules in code.
+- I read documentation in English without a translator.
+
+<br>
+
+### Find me
 
 [LinkedIn](https://www.linkedin.com/in/fabricio-candido)
