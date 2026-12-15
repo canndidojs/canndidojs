@@ -41,7 +41,7 @@ Sistema de Windows que substituiu papel, planilha e a "caixinha de notas" na rot
 
 **Por que ele se sustenta**
 
-- **125 versões em dois meses** (v1.0.0 em 13/10 até v2.45.1 em 14/12), cada uma registrada no changelog, com aviso de atualização dentro do programa.
+- **125 versões**, cada uma registrada no changelog, com aviso de atualização dentro do programa.
 - **3 computadores ao mesmo tempo** na mesma pasta de dados: cada registro é um arquivo, a gravação é atômica (`fsync`) e há cópia de segurança automática por dia.
 - **44 arquivos de teste automático** que abrem o programa de verdade, digitam pelo teclado e conferem tela, dados gravados e planilhas, inclusive texto malicioso digitado em todos os campos.
 

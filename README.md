@@ -41,7 +41,7 @@ A Windows desktop system that replaced paper slips, spreadsheets and the "box of
 
 **Why it holds up**
 
-- **125 releases in two months** (v1.0.0 on Oct 13 to v2.45.1 on Dec 14), each one logged in a changelog, with an update notice inside the app.
+- **125 releases**, each one logged in a changelog, with an update notice inside the app.
 - **3 computers at once** on the same data folder: every record is its own file, writes are atomic (`fsync`), and there is an automatic daily backup.
 - **44 automated test files** that open the real app, type on the keyboard and check the screen, the saved data and the spreadsheets, including malicious text typed into every field.
 
