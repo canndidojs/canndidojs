@@ -6,6 +6,8 @@
 
 <p align="right"><sub><a href="https://github.com/canndidojs/canndidojs/blob/main/README.md">English</a> &nbsp;·&nbsp; <b>Português</b></sub></p>
 
+Gravataí, RS &nbsp;·&nbsp; Português &nbsp;·&nbsp; Inglês técnico &nbsp;·&nbsp; Administração + código
+
 Estudante de **Administração** (UNIASSELVI) e desenvolvedor, em Gravataí (RS). Divido o dia entre a planilha de gestão e o código.
 
 Gosto de software que o pessoal realmente usa. Quem usa o ERP em que trabalho senta a poucos metros de mim e avisa na hora quando algo não funciona, e é por isso que eu começo sempre perguntando como o processo é hoje, onde ele trava e quem vai usar a tela.
@@ -93,7 +95,7 @@ Sistema de Windows que substituiu papel, planilha e a "caixinha de notas" na rot
 
 <br>
 
-<sub>Cursos: <b>CodeBoost</b> (<a href="https://github.com/canndidojs/codeboost-curso">exercícios</a>) · AWS Cloud Practitioner (estudando)</sub>
+<sub>Curso: <b>CodeBoost</b> (<a href="https://github.com/canndidojs/codeboost-curso">exercícios</a>)<br>Certificação: <b>AWS Certified Cloud Practitioner</b> (CLF-C02), em andamento</sub>
 
 <br>
 

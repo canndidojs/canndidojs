@@ -6,6 +6,8 @@
 
 <p align="right"><sub><b>English</b> &nbsp;·&nbsp; <a href="https://github.com/canndidojs/canndidojs/blob/main/README.pt-BR.md">Português</a></sub></p>
 
+Gravataí, RS, Brazil &nbsp;·&nbsp; Portuguese &nbsp;·&nbsp; Technical English &nbsp;·&nbsp; Administration + code
+
 Administration student at **UNIASSELVI** and developer, based in Gravataí, Brazil. I split my day between the management spreadsheet and the code.
 
 I like software that people actually use. The people who use the ERP I work on sit a few meters from me and tell me right away when something breaks, so I always start by asking how the process works today, where it gets stuck and who will use the screen.
@@ -93,7 +95,7 @@ A Windows desktop system that replaced paper slips, spreadsheets and the "box of
 
 <br>
 
-<sub>Courses: <b>CodeBoost</b> (<a href="https://github.com/canndidojs/codeboost-curso">exercises</a>) · AWS Cloud Practitioner (studying)</sub>
+<sub>Course: <b>CodeBoost</b> (<a href="https://github.com/canndidojs/codeboost-curso">exercises</a>)<br>Certification: <b>AWS Certified Cloud Practitioner</b> (CLF-C02), in progress</sub>
 
 <br>
 
