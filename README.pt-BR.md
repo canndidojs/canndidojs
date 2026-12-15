@@ -26,6 +26,40 @@ Gosto de software que o pessoal realmente usa. Quem usa o ERP em que trabalho se
 
 <br>
 
+### ERP da Artuga
+
+Sistema de Windows que substituiu papel, planilha e a "caixinha de notas" na rotina de uma empresa de terraplenagem. Construí a partir do processo: pergunto como o trabalho é feito hoje, onde ele trava e quem vai usar a tela, e levo o retorno de quem usa, a poucos metros de mim.
+
+**O que ele faz**
+
+- **Lançamentos e medição:** registra os papéis dos motoristas e operadores (romaneio, placa, cliente, serviço, horas ou m³) e gera a planilha Excel de medição no modelo da empresa, uma por cliente por mês.
+- **Orçamentos:** numerados `ORC-0001`, com revisões e situação, exportados em Excel e PDF.
+- **A receber:** por cliente, o que está fechado, enviado e pago; várias notas de uma vez, pagamento parcial.
+- **Notas fiscais e boletos:** solte a foto de um comprovante e um OCR local (sem internet) preenche a ficha. Ele nunca decide "pago" sozinho. Boleto parcelado, importação de extrato (OFX) e fornecedores.
+- **Frota:** veículos, custo de manutenção por km ou hora, aviso de troca de óleo.
+- **Folha ponto:** funcionários, cálculo mensal, planilha para a contabilidade e PDF para imprimir.
+
+**Por que ele se sustenta**
+
+- **125 versões em dois meses** (v1.0.0 em 13/10 até v2.45.1 em 14/12), cada uma registrada no changelog, com aviso de atualização dentro do programa.
+- **3 computadores ao mesmo tempo** na mesma pasta de dados: cada registro é um arquivo, a gravação é atômica (`fsync`) e há cópia de segurança automática por dia.
+- **44 arquivos de teste automático** que abrem o programa de verdade, digitam pelo teclado e conferem tela, dados gravados e planilhas, inclusive texto malicioso digitado em todos os campos.
+
+<sub>As telas abaixo usam apenas dados fictícios.</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/erp/inicio.png" alt="Tela inicial" width="100%"></td>
+    <td width="50%" valign="top"><img src="assets/erp/lancamentos.png" alt="Lançamentos" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/erp/orcamentos.png" alt="Orçamentos" width="100%"></td>
+    <td width="50%" valign="top"><img src="assets/erp/a-receber.png" alt="A receber" width="100%"></td>
+  </tr>
+</table>
+
+<br>
+
 ### Trabalhos selecionados
 
 <table>
@@ -34,7 +68,7 @@ Gosto de software que o pessoal realmente usa. Quem usa o ERP em que trabalho se
     <td width="50%" valign="top"><a href="https://github.com/canndidojs/emberbar"><b>Emberbar</b></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><sub>Sistema de gestão usado todo dia na empresa. Fiz a análise e o desenvolvimento de 2 módulos e sigo mantendo e evoluindo. Código privado.</sub></td>
+    <td width="50%" valign="top"><sub>Sistema de gestão usado todo dia na empresa. Detalhes acima. Código privado.</sub></td>
     <td width="50%" valign="top"><sub>Mostra os seus limites de uso do Claude direto na barra de tarefas do Windows.</sub></td>
   </tr>
   <tr>

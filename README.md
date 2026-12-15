@@ -26,6 +26,40 @@ I like software that people actually use. The people who use the ERP I work on s
 
 <br>
 
+### Artuga ERP
+
+A Windows desktop system that replaced paper slips, spreadsheets and the "box of receipts" in the daily routine of an earthmoving company. I built it starting from the process: I ask how the work is done today, where it gets stuck and who will use the screen, and I take the feedback from the people who use it, a few meters from my desk.
+
+**What it does**
+
+- **Loads and measurement:** records the drivers' and operators' slips (ticket, plate, client, service, hours or m³) and generates the Excel measurement sheet in the company template, one per client per month.
+- **Quotes:** numbered `ORC-0001`, with revisions and status, exported to Excel and PDF.
+- **Receivables:** per client, what is closed, sent and paid; several notes at once, partial payments.
+- **Invoices and bills:** drop a photo of a receipt and a local OCR (no internet) fills in the form. It never decides "paid" by itself. Installment bills, bank statement import (OFX) and suppliers.
+- **Fleet:** vehicles, maintenance cost per km or hour, oil-change alerts.
+- **Timesheet:** employees, monthly calculation, spreadsheet for the accountant and a printable PDF.
+
+**Why it holds up**
+
+- **125 releases in two months** (v1.0.0 on Oct 13 to v2.45.1 on Dec 14), each one logged in a changelog, with an update notice inside the app.
+- **3 computers at once** on the same data folder: every record is its own file, writes are atomic (`fsync`), and there is an automatic daily backup.
+- **44 automated test files** that open the real app, type on the keyboard and check the screen, the saved data and the spreadsheets, including malicious text typed into every field.
+
+<sub>Screens below use fictitious data only.</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/erp/inicio.png" alt="Home screen" width="100%"></td>
+    <td width="50%" valign="top"><img src="assets/erp/lancamentos.png" alt="Loads" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/erp/orcamentos.png" alt="Quotes" width="100%"></td>
+    <td width="50%" valign="top"><img src="assets/erp/a-receber.png" alt="Receivables" width="100%"></td>
+  </tr>
+</table>
+
+<br>
+
 ### Selected work
 
 <table>
@@ -34,7 +68,7 @@ I like software that people actually use. The people who use the ERP I work on s
     <td width="50%" valign="top"><a href="https://github.com/canndidojs/emberbar"><b>Emberbar</b></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><sub>Management system used daily at the company. I did the analysis and development of 2 modules and keep maintaining and evolving it. Private code.</sub></td>
+    <td width="50%" valign="top"><sub>Management system used daily at the company. Details above. Private code.</sub></td>
     <td width="50%" valign="top"><sub>Shows your Claude usage limits right in the Windows taskbar.</sub></td>
   </tr>
   <tr>
