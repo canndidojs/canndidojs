@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v9.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v9.svg">
-  <img alt="Fabrício Candido. Administration student and developer." src="assets/banner-dark-v9.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v10.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v10.svg">
+  <img alt="Fabrício Candido. Administration student and developer." src="assets/banner-dark-v10.svg" width="100%">
 </picture>
 
 <p align="right"><sub><a href="https://github.com/canndidojs/canndidojs/blob/main/README.md">English</a> &nbsp;·&nbsp; <b>Português</b></sub></p>
