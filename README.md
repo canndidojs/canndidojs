@@ -18,7 +18,7 @@ I like software that people actually use. The people who use the ERP I work on s
 
 <table>
   <tr><td><b>Languages</b></td><td>JavaScript &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; SQL</td></tr>
-  <tr><td><b>Front-end</b></td><td>React &nbsp;/&nbsp; HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; Bootstrap &nbsp;/&nbsp; Material UI</td></tr>
+  <tr><td><b>Front-end</b></td><td>React &nbsp;/&nbsp; HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; Material UI</td></tr>
   <tr><td><b>Back-end</b></td><td>Node.js &nbsp;/&nbsp; REST APIs</td></tr>
   <tr><td><b>Cloud</b></td><td>AWS (studying)</td></tr>
   <tr><td><b>Tools</b></td><td>Git &nbsp;/&nbsp; GitHub &nbsp;/&nbsp; VS Code</td></tr>
@@ -74,4 +74,4 @@ I like software that people actually use. The people who use the ERP I work on s
 
 ### Find me
 
-[LinkedIn](https://www.linkedin.com/in/fabricio-candido)
+[LinkedIn](https://www.linkedin.com/in/fabricio-candido) &nbsp;·&nbsp; [E-mail](mailto:cf.pessoal13@gmail.com)

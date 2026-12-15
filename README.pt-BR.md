@@ -18,7 +18,7 @@ Gosto de software que o pessoal realmente usa. Quem usa o ERP em que trabalho se
 
 <table>
   <tr><td><b>Linguagens</b></td><td>JavaScript &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; SQL</td></tr>
-  <tr><td><b>Front-end</b></td><td>React &nbsp;/&nbsp; HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; Bootstrap &nbsp;/&nbsp; Material UI</td></tr>
+  <tr><td><b>Front-end</b></td><td>React &nbsp;/&nbsp; HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; Material UI</td></tr>
   <tr><td><b>Back-end</b></td><td>Node.js &nbsp;/&nbsp; APIs REST</td></tr>
   <tr><td><b>Cloud</b></td><td>AWS (em estudo)</td></tr>
   <tr><td><b>Ferramentas</b></td><td>Git &nbsp;/&nbsp; GitHub &nbsp;/&nbsp; VS Code</td></tr>
@@ -74,4 +74,4 @@ Gosto de software que o pessoal realmente usa. Quem usa o ERP em que trabalho se
 
 ### Contato
 
-[LinkedIn](https://www.linkedin.com/in/fabricio-candido)
+[LinkedIn](https://www.linkedin.com/in/fabricio-candido) &nbsp;·&nbsp; [E-mail](mailto:cf.pessoal13@gmail.com)
