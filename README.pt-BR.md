@@ -108,6 +108,15 @@ Sistema de Windows que substituiu papel, planilha e a "caixinha de notas" na rot
 
 <br>
 
+### Números no GitHub
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=canndidojs&show_icons=true&locale=pt-br" alt="Números no GitHub" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=canndidojs&layout=compact&locale=pt-br" alt="Top languages" height="165">
+</p>
+
+<br>
+
 ### Contato
 
 [LinkedIn](https://www.linkedin.com/in/fabricio-candido) &nbsp;·&nbsp; [E-mail](mailto:cf.pessoal13@gmail.com)
