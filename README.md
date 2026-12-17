@@ -108,10 +108,9 @@ A Windows desktop system that replaced paper slips, spreadsheets and the "box of
 
 <br>
 
-### GitHub stats
+### Top languages
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=canndidojs&show_icons=true" alt="GitHub stats" height="165">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=canndidojs&layout=compact" alt="Top languages" height="165">
 </p>
 

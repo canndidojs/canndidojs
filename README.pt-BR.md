@@ -108,11 +108,10 @@ Sistema de Windows que substituiu papel, planilha e a "caixinha de notas" na rot
 
 <br>
 
-### Números no GitHub
+### Linguagens mais usadas
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=canndidojs&show_icons=true&locale=pt-br" alt="Números no GitHub" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=canndidojs&layout=compact&locale=pt-br" alt="Top languages" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=canndidojs&layout=compact&locale=pt-br" alt="Linguagens mais usadas" height="165">
 </p>
 
 <br>
