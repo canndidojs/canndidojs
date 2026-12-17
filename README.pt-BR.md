@@ -19,9 +19,9 @@ Gosto de software que o pessoal realmente usa. Quem usa o ERP em que trabalho se
 ### Ferramentas
 
 <table>
-  <tr><td><b>Linguagens</b></td><td>JavaScript &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; SQL</td></tr>
-  <tr><td><b>Front-end</b></td><td>React &nbsp;/&nbsp; HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; Material UI</td></tr>
-  <tr><td><b>Back-end</b></td><td>Node.js &nbsp;/&nbsp; APIs REST</td></tr>
+  <tr><td><b>Linguagens</b></td><td>JavaScript &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; C# &nbsp;/&nbsp; SQL</td></tr>
+  <tr><td><b>Front-end</b></td><td>React &nbsp;/&nbsp; Next.js &nbsp;/&nbsp; HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; Material UI</td></tr>
+  <tr><td><b>Back-end</b></td><td>Node.js &nbsp;/&nbsp; APIs REST &nbsp;/&nbsp; Supabase</td></tr>
   <tr><td><b>Cloud</b></td><td>AWS (em estudo)</td></tr>
   <tr><td><b>Ferramentas</b></td><td>Git &nbsp;/&nbsp; GitHub &nbsp;/&nbsp; VS Code</td></tr>
 </table>
@@ -75,7 +75,7 @@ Sistema de Windows que substituiu papel, planilha e a "caixinha de notas" na rot
   </tr>
   <tr>
     <td width="50%" valign="top"><code>React</code> <code>Node.js</code> <code>SQL</code></td>
-    <td width="50%" valign="top"><code>Swift</code></td>
+    <td width="50%" valign="top"><code>C#</code> <code>Swift</code></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/canndidojs/agenda-obsidian"><b>Agenda Obsidian</b></a></td>
@@ -111,7 +111,7 @@ Sistema de Windows que substituiu papel, planilha e a "caixinha de notas" na rot
 ### Linguagens mais usadas
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=canndidojs&layout=compact&locale=pt-br" alt="Linguagens mais usadas" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=canndidojs&layout=compact&hide=html,scss,css&locale=pt-br" alt="Linguagens mais usadas" height="165">
 </p>
 
 <br>

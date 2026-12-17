@@ -19,9 +19,9 @@ I like software that people actually use. The people who use the ERP I work on s
 ### Tools
 
 <table>
-  <tr><td><b>Languages</b></td><td>JavaScript &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; SQL</td></tr>
-  <tr><td><b>Front-end</b></td><td>React &nbsp;/&nbsp; HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; Material UI</td></tr>
-  <tr><td><b>Back-end</b></td><td>Node.js &nbsp;/&nbsp; REST APIs</td></tr>
+  <tr><td><b>Languages</b></td><td>JavaScript &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; C# &nbsp;/&nbsp; SQL</td></tr>
+  <tr><td><b>Front-end</b></td><td>React &nbsp;/&nbsp; Next.js &nbsp;/&nbsp; HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; Material UI</td></tr>
+  <tr><td><b>Back-end</b></td><td>Node.js &nbsp;/&nbsp; REST APIs &nbsp;/&nbsp; Supabase</td></tr>
   <tr><td><b>Cloud</b></td><td>AWS (studying)</td></tr>
   <tr><td><b>Tools</b></td><td>Git &nbsp;/&nbsp; GitHub &nbsp;/&nbsp; VS Code</td></tr>
 </table>
@@ -75,7 +75,7 @@ A Windows desktop system that replaced paper slips, spreadsheets and the "box of
   </tr>
   <tr>
     <td width="50%" valign="top"><code>React</code> <code>Node.js</code> <code>SQL</code></td>
-    <td width="50%" valign="top"><code>Swift</code></td>
+    <td width="50%" valign="top"><code>C#</code> <code>Swift</code></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/canndidojs/agenda-obsidian"><b>Agenda Obsidian</b></a></td>
@@ -111,7 +111,7 @@ A Windows desktop system that replaced paper slips, spreadsheets and the "box of
 ### Top languages
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=canndidojs&layout=compact" alt="Top languages" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=canndidojs&layout=compact&hide=html,scss,css" alt="Top languages" height="165">
 </p>
 
 <br>
